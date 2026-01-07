@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+python-multipart
+python-dotenv
+supabase
+langgraph
+langchain
+langchain-core
+langchain-community
+langchain-google-genai
+pymupdf

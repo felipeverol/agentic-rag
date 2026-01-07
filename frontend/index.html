@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Agentic RAG</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="chat-container">
+
+    <header class="chat-header">
+      🤖 Agentic RAG
+    </header>
+
+    <!-- Upload -->
+    <div class="upload-box">
+      <input type="file" id="fileInput" accept=".pdf" />
+      <button onclick="uploadFile()">Enviar PDF</button>
+      <span id="uploadStatus"></span>
+    </div>
+
+    <!-- Mensagens -->
+    <div id="messages" class="chat-messages"></div>
+
+    <!-- Input -->
+    <div class="chat-input">
+      <input
+        type="text"
+        id="userInput"
+        placeholder="Pergunte sobre o material enviado..."
+      />
+      <button onclick="sendMessage()">Enviar</button>
+    </div>
+
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
